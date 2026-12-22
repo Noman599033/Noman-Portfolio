@@ -148,10 +148,10 @@ export const Projects = () => {
                         <Nav.Link eventKey="second">Javascript (React)</Nav.Link>
                       </Nav.Item>
                       <Nav.Item>
-                        <Nav.Link eventKey="fourth">TypeScript</Nav.Link>
+                        <Nav.Link eventKey="third">TypeScript</Nav.Link>
                       </Nav.Item>
                       <Nav.Item>
-                        <Nav.Link eventKey="third">Others</Nav.Link>
+                        <Nav.Link eventKey="fourth">Others</Nav.Link>
                       </Nav.Item>
 
                     </Nav>

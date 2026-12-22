@@ -22,17 +22,19 @@ export const ProjectCard = ({
   return (
     <>
       <Col size={12} sm={6} md={4}>
-        <div className="proj-imgbx" onClick={handleOpen} style={{ cursor: "pointer" }}>
-          <img src={imgUrl} alt={title} />
-          <div className="proj-txtx">
-            <h4>{title}</h4>
-            <span>{description}</span>
+        <div className="project-card-wrapper">
+          <div className="proj-imgbx" onClick={handleOpen} style={{ cursor: "pointer" }}>
+            <img src={imgUrl} alt={title} />
+            <div className="proj-txtx">
+              <h4>{title}</h4>
+              <span>{description}</span>
+            </div>
           </div>
-        </div>
-        <div className="projBtnDiv">
-          <button className="projBtn" onClick={handleOpen}>
-            Details
-          </button>
+          <div className="projBtnDiv">
+            <button className="projBtn" onClick={handleOpen}>
+              Details
+            </button>
+          </div>
         </div>
       </Col>
 
