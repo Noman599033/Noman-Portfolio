@@ -31,7 +31,7 @@ export const Footer = () => {
           </Col>
           <Col size={12} sm={6} className="text-center text-sm-end">
             <div className="social-icon">
-              <a href="https://www.linkedin.com/in/abdullah-noman-16b45b18b/"><img src={navIcon1} alt="linkedin" /></a>
+              <a href="https://www.linkedin.com/in/mdabdullahnoman/"><img src={navIcon1} alt="linkedin" /></a>
               <a href="https://www.facebook.com/jkiuytre3545667?mibextid=2JQ9oc"><img src={navIcon2} alt="facebook" /></a>
               <a href="https://github.com/Noman599033"><img src={navIcon4} alt="github" /></a>
             </div>
