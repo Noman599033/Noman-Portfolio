@@ -1,5 +1,7 @@
 import { Container, Row, Col } from "react-bootstrap";
 
+
+
 export const VideoResume = () => {
   // Replace VIDEO_EMBED_URL with your YouTube/Google Drive embed URL or local MP4 path
   const videoEmbedUrl = "";
@@ -8,10 +10,9 @@ export const VideoResume = () => {
     <section className="video-resume-section" id="video-resume">
       <Container>
         <div className="section-header text-center mb-5">
-          <h2>Video Resume (Under 2 Minutes)</h2>
-          <p>
-            A quick introduction covering my designation, work journey, key
-            learnings, and future goals.
+          <h2>Video Resume</h2>
+          <p style={{ maxWidth: "100%" }}>
+            A quick introduction covering my designation, work journey, key learnings, and future goals.
           </p>
         </div>
         <Row className="align-items-center g-4">
@@ -28,8 +29,7 @@ export const VideoResume = () => {
                 <div className="video-placeholder">
                   <h5>Video Resume Ready to Embed</h5>
                   <p className="mb-0">
-                    Add your YouTube/Google Drive embed link in{" "}
-                    <code>src/components/VideoResume.js</code> (under 2 min).
+
                   </p>
                 </div>
               )}
